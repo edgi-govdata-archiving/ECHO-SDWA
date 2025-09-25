@@ -1,0 +1,232 @@
+﻿Column Number,Column Names,Description
+1,OBJECTID,Unique ID for block group in geodatabase
+2,Shape,Coordinates defining the features
+3,ID,Census FIPS code for block group
+4,STATE_NAME,Name of state
+5,ST_ABBREV,Two-letter abbreviation for state
+6,CNTY_NAME,County Name
+7,REGION,US EPA region number
+8,ACSTOTPOP,Total population
+9,ACSIPOVBAS,Population for whom poverty status is determined
+10,ACSEDUCBAS,Population 25 years and over
+11,ACSTOTHH,Households (for limited English speaking)
+12,ACSTOTHU,Housing units (for % built pre-1960)
+13,ACSUNEMPBAS,Unemployment base--persons in civilian labor force (unemployment rate)
+14,ACSDISABBAS,Disability base--civilian non-institutionalized population
+15,DEMOGIDX_2,Demographic Index 
+16,DEMOGIDX_5,Supplemental Demographic Index
+17,PEOPCOLOR,People of color
+18,PEOPCOLORPCT,% people of color
+19,LOWINCOME,Low income
+20,LOWINCPCT,% low income
+21,UNEMPLOYED,Unemployed in civilian labor force
+22,UNEMPPCT,% unemployed
+23,DISABILITY,Persons with disabilities
+24,DISABILITYPCT,% persons with disabilities
+25,LINGISO,Limited English speaking households
+26,LINGISOPCT,% Limited English speaking households
+27,LESSHS,Less than high school education
+28,LESSHSPCT,% less than high school education
+29,UNDER5,Under age 5
+30,UNDER5PCT,% under age 5
+31,OVER64,Over age 64
+32,OVER64PCT,% over age 64
+33,LIFEEXPPCT,% low life expectancy
+34,PM25,Particulate Matter 2.5
+35,OZONE,Ozone
+36,DSLPM,Diesel particulate matter
+37,RSEI_AIR,Toxic Releases to Air
+38,PTRAF,Traffic proximity
+39,PRE1960,Housing units built before 1960
+40,PRE1960PCT,Lead Paint
+41,PNPL,Superfund proximity
+42,PRMP,RMP facility proximity
+43,PTSDF,Hazardous waste proximity
+44,UST,Underground storage tanks
+45,PWDIS,Wastewater discharge
+46,NO2,Nitrogen Dioxide (NO2)
+47,DWATER,Drinking Water Non-Compliance
+48,D2_PM25,Particulate Matter 2.5 EJ Index
+49,D5_PM25,Particulate Matter 2.5 Supplemental Index
+50,D2_OZONE,Ozone EJ Index
+51,D5_OZONE ,Ozone Supplemental Index
+52,D2_DSLPM,Diesel particulate matter EJ Index
+53,D5_DSLPM ,Diesel particulate matter Supplemental Index
+54,D2_RSEI_AIR,Toxic Releases to Air EJ Index
+55,D5_RSEI_AIR,Toxic Releases to Air Supplemental Index
+56,D2_PTRAF,Traffic proximity EJ Index
+57,D5_PTRAF ,Traffic proximity Supplemental Index
+58,D2_LDPNT,Lead paint EJ Index
+59,D5_LDPNT ,Lead paint Supplemental Index
+60,D2_PNPL,Superfund Proximity EJ Index
+61,D5_PNPL ,Superfund Proximity Supplemental Index
+62,D2_PRMP,RMP Facility Proximity EJ Index
+63,D5_PRMP ,RMP Facility Proximity Supplemental Index
+64,D2_PTSDF,Hazardous waste proximity EJ Index
+65,D5_PTSDF ,Hazardous waste proximity Supplemental Index
+66,D2_UST,Underground storage tanks EJ Index
+67,D5_UST ,Underground storage tanks Supplemental Index
+68,D2_PWDIS,Wastewater discharge EJ Index
+69,D5_PWDIS ,Wastewater discharge Supplemental Index
+70,D2_NO2,Nitrogen Dioxide (NO2) EJ Index
+71,D5_NO2,Nitrogen Dioxide (NO2) Supplemental Index
+72,D2_DWATER,Drinking Water Non-Compliance EJ Index
+73,D5_DWATER,Drinking Water Non-Compliance Supplemental Index
+74,P_DEMOGIDX_2,Percentile for Demographic Index
+75,P_DEMOGIDX_5,Percentile for Supplemental Demographic Index
+76,P_PEOPCOLORPCT,Percentile for % people of color
+77,P_LOWINCPCT,Percentile for % low income
+78,P_UNEMPPCT,Percentile for % unemployed
+79,P_DISABILITYPCT,Percentile for % persons with disabilities
+80,P_LINGISOPCT,Percentile for % limited English speaking
+81,P_LESSHSPCT,Percentile for % less than high school education
+82,P_UNDER5PCT,Percentile for % under age 5
+83,P_OVER64PCT,Percentile for % over age 64
+84,P_LIFEEXPPCT,Percentile for Low Life Expectancy
+85,P_PM25,Percentile for Particulate Matter 2.5
+86,P_OZONE,Percentile for Ozone
+87,P_DSLPM,Percentile for  Diesel particulate matter
+88,P_RSEI_AIR,Percentile for Toxic Releases to Air
+89,P_PTRAF,Percentile for Traffic proximity
+90,P_LDPNT,Percentile for Lead paint
+91,P_PNPL,Percentile for Superfund proximity
+92,P_PRMP,Percentile for RMP facility proximity
+93,P_PTSDF,Percentile for Hazardous waste proximity
+94,P_UST,Percentile for Underground storage tanks
+95,P_PWDIS,Percentile for Wastewater discharge
+96,P_NO2,Percentile for Nitrogen Dioxide (NO2)
+97,P_DWATER,Percentile for Drinking Water Non-Compliance
+98,P_D2_PM25,Percentile for Particulate Matter 2.5 EJ Index
+99,P_D5_PM25,Percentile for Particulate Matter 2.5 Supplemental Index
+100,P_D2_OZONE,Percentile for Ozone EJ Index
+101,P_D5_OZONE,Percentile for Ozone Supplemental Index
+102,P_D2_DSLPM,Percentile for Diesel particulate matter EJ Index
+103,P_D5_DSLPM,Percentile for Diesel particulate matter Supplemental Index
+104,P_D2_RSEI_AIR,Percentile for Toxic Releases to Air EJ Index
+105,P_D5_RSEI_AIR,Percentile for Toxic Releases to Air Supplemental Index
+106,P_D2_PTRAF,Percentile for Traffic proximity EJ Index
+107,P_D5_PTRAF,Percentile for Traffic proximity Supplemental Index
+108,P_D2_LDPNT,Percentile for Lead paint EJ Index
+109,P_D5_LDPNT,Percentile for Lead paint Supplemental Index
+110,P_D2_PNPL,Percentile for Superfund proximity EJ Index
+111,P_D5_PNPL,Percentile for Superfund proximity Supplemental Index
+112,P_D2_PRMP,Percentile for RMP Facility Proximity EJ Index
+113,P_D5_PRMP,Percentile for RMP Facility Proximity Supplemental Index
+114,P_D2_PTSDF,Percentile for Hazardous waste proximity EJ Index
+115,P_D5_PTSDF,Percentile for Hazardous waste proximity Supplemental Index
+116,P_D2_UST,Percentile for Underground storage tanks EJ Index
+117,P_D5_UST,Percentile for Underground storage tanks Supplemental Index
+118,P_D2_PWDIS,Percentile for Wastewater discharge EJ Index
+119,P_D5_PWDIS,Percentile for Wastewater discharge Supplemental Index
+120,P_D2_NO2,Percentile for Nitrogen Dioxide (NO2) EJ Index
+121,P_D5_NO2,Percentile for Nitrogen Dioxide (NO2) Supplemental Index
+122,P_D2_DWATER,Percentile for Drinking Water Non-Compliance EJ Index
+123,P_D5_DWATER,Percentile for Drinking Water Non-Compliance Supplemental Index
+124,B_DEMOGIDX_2,Map color bin for Demographic Index
+125,B_DEMOGIDX_5,Map color bin for Supplemental Demographic Index
+126,B_PEOPCOLORPCT,Map color bin for % people of color
+127,B_LOWINCPCT,Map color bin for % low income
+128,B_UNEMPPCT,Map color bin for % unemployed
+129,B_DISABILITYPCT,Map color bin for % persons with disabilities
+130,B_LINGISOPCT,Map color bin for % limited English speaking
+131,B_LESSHSPCT,Map color bin for % less than high school education
+132,B_UNDER5PCT,Map color bin for % under age 5
+133,B_OVER64PCT,Map color bin for % over age 64
+134,B_LIFEEXPPCT,Map color bin for Low Life Expectancy
+135,B_PM25,Map color bin for Particulate Matter 2.5
+136,B_OZONE,Map color bin for Ozone
+137,B_DSLPM,Map color bin for  Diesel particulate matter
+138,B_RSEI_AIR,Map color bin for Toxic Releases to Air
+139,B_PTRAF,Map color bin for Traffic proximity
+140,B_LDPNT,Map color bin for Lead paint
+141,B_PNPL,Map color bin for Superfund proximity
+142,B_PRMP,Map color bin for RMP facility proximity
+143,B_PTSDF,Map color bin for Hazardous waste proximity
+144,B_UST,Map color bin for Underground storage tanks
+145,B_PWDIS,Map color bin for Wastewater discharge
+146,B_NO2,Map color bin for Nitrogen Dioxide (NO2)
+147,B_DWATER,Map color bin for Drinking Water Non-Compliance
+148,B_D2_PM25,Map color bin for Particulate Matter 2.5 EJ Index
+149,B_D5_PM25,Map color bin for Particulate Matter 2.5 Supplemental Index
+150,B_D2_OZONE,Map color bin for Ozone EJ Index
+151,B_D5_OZONE,Map color bin for Ozone Supplemental Index
+152,B_D2_DSLPM,Map color bin for  Diesel particulate matter EJ Index
+153,B_D5_DSLPM,Map color bin for  Diesel particulate matter Supplemental Index
+154,B_D2_RSEI_AIR,Map color bin for Toxic Releases to Air EJ Index
+155,B_D5_RSEI_AIR,Map color bin for Toxic Releases to Air Supplemental Index
+156,B_D2_PTRAF,Map color bin for Traffic proximity EJ Index
+157,B_D5_PTRAF,Map color bin for Traffic proximity Supplemental Index
+158,B_D2_LDPNT,Map color bin for Lead paint EJ Index
+159,B_D5_LDPNT,Map color bin for Lead paint Supplemental Index
+160,B_D2_PNPL,Map color bin for Superfund proximity EJ Index
+161,B_D5_PNPL,Map color bin for Superfund proximity Supplemental Index
+162,B_D2_PRMP,Map color bin for RMP Facility Proximity EJ Index
+163,B_D5_PRMP,Map color bin for RMP Facility Proximity Supplemental Index
+164,B_D2_PTSDF,Map color bin for Hazardous waste proximity EJ Index
+165,B_D5_PTSDF,Map color bin for Hazardous waste proximity Supplemental Index
+166,B_D2_UST,Map color bin for Underground storage tanks EJ Index
+167,B_D5_UST,Map color bin for Underground storage tanks Supplemental Index
+168,B_D2_PWDIS,Map color bin for Wastewater discharge EJ Index
+169,B_D5_PWDIS,Map color bin for Wastewater discharge Supplemental Index
+170,B_D2_NO2,Map color bin for Nitrogen Dioxide (NO2) EJ Index
+171,B_D5_NO2,Map color bin for Nitrogen Dioxide (NO2) Supplemental Index
+172,B_D2_DWATER,Map color bin for Drinking Water Non-Compliance EJ Index
+173,B_D5_DWATER,Map color bin for Drinking Water Non-Compliance Supplemental Index
+174,T_DEMOGIDX_2,Map popup text for Demographic Index
+175,T_DEMOGIDX_5,Map popup text for Supplemental Demographic Index
+176,T_PEOPCOLORPCT,Map popup text for % people of color
+177,T_LOWINCPCT,Map popup text for % low income
+178,T_UNEMPPCT,Map popup text for % unemployed
+179,T_DISABILITYPCT,Map popup text for % persons with disabilities
+180,T_LINGISOPCT,Map popup text for % limited English speaking
+181,T_LESSHSPCT,Map popup text for % less than high school education
+182,T_UNDER5PCT,Map popup text for % under age 5
+183,T_OVER64PCT,Map popup text for % over age 64
+184,T_LIFEEXPPCT,Map popup text for Low Life Expectancy
+185,T_PM25,Map popup text for Particulate Matter 2.5
+186,T_OZONE,Map popup text for Ozone
+187,T_DSLPM,Map popup text for  Diesel particulate matter
+188,T_RSEI_AIR,Map popup text for Toxic Releases to Air
+189,T_PTRAF,Map popup text for Traffic proximity
+190,T_LDPNT,Map popup text for Lead paint
+191,T_PNPL,Map popup text for Superfund proximity
+192,T_PRMP,Map popup text for RMP facility proximity
+193,T_PTSDF,Map popup text for Hazardous waste proximity
+194,T_UST,Map popup text for Underground storage tanks
+195,T_PWDIS,Map popup text for Wastewater discharge
+196,T_NO2,Map popup text for Nitrogen Dioxide (NO2)
+197,T_DWATER,Map popup text for Drinking Water Non-Compliance
+198,T_D2_PM25,Map popup text for Particulate Matter 2.5 EJ Index
+199,T_D5_PM25,Map popup text for Particulate Matter 2.5 Supplemental Index
+200,T_D2_OZONE,Map popup text for Ozone EJ Index
+201,T_D5_OZONE,Map popup text for Ozone Supplemental Index
+202,T_D2_DSLPM,Map popup text for  Diesel particulate matter EJ Index
+203,T_D5_DSLPM,Map popup text for  Diesel particulate matter Supplemental Index
+204,T_D2_RSEI_AIR,Map popup text for Toxic Releases to Air EJ Index
+205,T_D5_RSEI_AIR,Map popup text for Toxic Releases to Air Supplemental Index
+206,T_D2_PTRAF,Map popup text for Traffic proximity EJ Index
+207,T_D5_PTRAF,Map popup text for Traffic proximity Supplemental Index
+208,T_D2_LDPNT,Map popup text for Lead paint EJ Index
+209,T_D5_LDPNT,Map popup text for Lead paint Supplemental Index
+210,T_D2_PNPL,Map popup text for Superfund proximity EJ Index
+211,T_D5_PNPL,Map popup text for Superfund proximity Supplemental Index
+212,T_D2_PRMP,Map popup text for RMP Facility Proximity EJ Index
+213,T_D5_PRMP,Map popup text for RMP Facility Proximity Supplemental Index
+214,T_D2_PTSDF,Map popup text for Hazardous waste proximity EJ Index
+215,T_D5_PTSDF,Map popup text for Hazardous waste proximity Supplemental Index
+216,T_D2_UST,Map popup text for Underground storage tanks EJ Index
+217,T_D5_UST,Map popup text for Underground storage tanks Supplemental Index
+218,T_D2_PWDIS,Map popup text for Wastewater discharge EJ Index
+219,T_D5_PWDIS,Map popup text for Wastewater discharge Supplemental Index
+220,T_D2_NO2,Map popup text for Nitrogen Dioxide (NO2) EJ Index
+221,T_D5_NO2,Map popup text for Nitrogen Dioxide (NO2) Supplemental Index
+222,T_D2_DWATER,Map popup text for Drinking Water Non-Compliance EJ Index
+223,T_D5_DWATER,Map popup text for Drinking Water Non-Compliance Supplemental Index
+224,AREALAND,Land area in square meters
+225,AREAWATER,Water area in square meters
+226,NPL_CNT,Number of Superfund facilities in the block group
+227,TSDF_CNT,Number of Hazardous waste facilities in the block group
+228,EXCEED2_COUNT_80,Number of EJ Indexes exceeding 80 percentile
+229,EXCEED2_COUNT_80_SUP,Number of Supplemental Indexes exceeding 80 percentile
+230,Shape_Length,Shape length
+231,Shape_Area,Shape area
